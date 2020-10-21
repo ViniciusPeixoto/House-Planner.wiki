@@ -10,7 +10,7 @@ Você precisa:
 
 6. Não se esqueça de substituir **CAMINHO**, **respectivamente**, pelo caminho até o diretório do **projeto**, até seu **programa** e até o local onde a **saída** deve ser salva. Também substitua **PROGRAMA** pelo **nome** **do** **seu** **programa** salvo e SAIDA para o nome desejado para o arquivo de saída.
 
-##Como Funciona?
+## Como Funciona?
 A HPL é definida por uma gramática, explicada na página Home desta Wiki, e pode ser encontrada no arquivo HP.g4 dentro deste projeto.
 O compilador da lingúagem é composto por 3 analisadores (léxico, sintático e semântico) e por um gerador de código.
 #### Análise Léxica:
