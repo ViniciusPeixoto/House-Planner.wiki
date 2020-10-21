@@ -1,6 +1,6 @@
 ## Como Usar?
 
-Para o usar este compilador você precisa:
+Você precisa:
 1.  Baixar ou clonar este repositório na sua máquina local
 2.  Ter instalada a IDE Apache NetBeans IDE 12.0 (ou equivalente)
 3.  Abrir o projeto na sua IDE e "construir" o projeto, na IDE sugerida basta clicar no botão "clean and build" simbolizado por um martelo e uma vassoura
@@ -11,6 +11,7 @@ Para o usar este compilador você precisa:
 6. Não se esqueça de substituir **CAMINHO**, **respectivamente**, pelo caminho até o diretório do **projeto**, até seu **programa** e até o local onde a **saída** deve ser salva. Também substitua **PROGRAMA** pelo **nome** **do** **seu** **programa** salvo e SAIDA para o nome desejado para o arquivo de saída.
 
 ##Como Funciona?
+A HPL é definida por uma gramática, explicada na página Home desta Wiki, e pode ser encontrada no arquivo HP.g4 dentro deste projeto.
 O compilador da lingúagem é composto por 3 analisadores (léxico, sintático e semântico) e por um gerador de código.
 #### Análise Léxica:
 O analisador léxico pode identificar os seguintes erros: 
@@ -24,7 +25,7 @@ O analisador sintático pode identificar os seguintes erros:
 O analisador semântico pode identificar os seguintes erros: 
 * Declaração de um indentificador já existente
 * Uso de um identificador não declarado
-* Comando BuilHouse não declarado ou em posição inadequada
+* Uso de um tipo não declarado
 #### Geração de Código: 
 Ao rodar o código é gerada uma tabela com os cômodos validados e as seguintes infos pra cada cômodo:
 * Nome: IDENTIFIER
