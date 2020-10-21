@@ -22,7 +22,7 @@ O analisador léxico pode identificar os seguintes erros:
 O analisador sintático pode identificar os seguintes erros: 
 * Operação entre tipos de dados diferentes
 * Comandos incompletos
-#### Análise Semântico:
+#### Análise Semântica:
 O analisador semântico pode identificar os seguintes erros: 
 * Declaração de um indentificador já existente
 * Uso de um identificador não declarado
