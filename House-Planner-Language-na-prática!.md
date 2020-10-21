@@ -4,7 +4,7 @@ Você precisa:
 1.  Baixar ou clonar este repositório na sua máquina local
 2.  Ter instalada a IDE Apache NetBeans IDE 12.0 (ou equivalente)
 3.  Abrir o projeto na sua IDE e "construir" o projeto, na IDE sugerida basta clicar no botão "clean and build" simbolizado por um martelo e uma vassoura
-4.  Escrever o seu programa na linguagem HPL num arquivo .txt
+4.  Escrever o seu programa na linguagem HPL num arquivo .txt (ou utilizar os exemplos disponíveis na pasta **Teste** deste projeto)
 5.  Abrir o seu prompt de comando e usar o seguinte comando:
 > `java -jar "C:\CAMINHO\House-Planner\house-planner\target\house-planner-1.0-SNAPSHOT-jar-with-dependencies.jar" "C:\CAMINHO\PROGRAMA.txt" "C:\CAMINHO\SAIDA.txt"`
 
