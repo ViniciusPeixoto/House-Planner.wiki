@@ -4,11 +4,12 @@ Você precisa:
 1.  Baixar ou clonar este repositório na sua máquina local
 2.  Ter instalada a IDE Apache NetBeans IDE 12.0 (ou equivalente)
 3.  Abrir o projeto na sua IDE e "construir" o projeto, na IDE sugerida basta clicar no botão "clean and build" simbolizado por um martelo e uma vassoura
-4.  Escrever o seu programa na linguagem HPL num arquivo .txt (ou utilizar os exemplos disponíveis na pasta **Teste** deste projeto)
-5.  Abrir o seu prompt de comando e usar o seguinte comando:
+4.  Escrever o seu programa na linguagem HPL num arquivo .txt 
+5.  Uma outra opção para o ítem 4 seria utilizar os exemplos disponíveis na pasta **Teste** deste projeto
+6.  Abrir o seu prompt de comando e usar o seguinte comando, com as modificações sugeridas no ítem 7:
 > `java -jar "C:\CAMINHO\House-Planner\house-planner\target\house-planner-1.0-SNAPSHOT-jar-with-dependencies.jar" "C:\CAMINHO\PROGRAMA.txt" "C:\CAMINHO\SAIDA.txt"`
 
-6. Não se esqueça de substituir **CAMINHO**, **respectivamente**, pelo caminho até o diretório do **projeto**, até seu **programa** e até o local onde a **saída** deve ser salva. Também substitua **PROGRAMA** pelo **nome** **do** **seu** **programa** salvo e SAIDA para o nome desejado para o arquivo de saída.
+7. Não se esqueça de substituir **CAMINHO**, **respectivamente**, pelo caminho até o diretório do **projeto**, até seu **programa** e até o local onde a **saída** deve ser salva. Também substitua **PROGRAMA** pelo **nome** **do** **seu** **programa** salvo e SAIDA para o nome desejado para o arquivo de saída.
 
 ## Como Funciona?
 A HPL é definida por uma gramática, explicada na página Home desta Wiki, e pode ser encontrada no arquivo HP.g4 dentro deste projeto.
