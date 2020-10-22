@@ -1,4 +1,4 @@
-#### Com a HPL você pode definir uma lista de cômodos e verificar a validade destes, analisando a estrutura básica de uma casa e a área disponível para a construção.
+#### Com a House Planner Language (HPL) você pode definir uma lista de cômodos e verificar a validade destes, analisando a estrutura básica de uma casa e a área disponível para a construção.
 A linguagem foi projetada durante a discilplina de Construção de Compiladores 1, ministrada pelo professor Daniel Lucrédio **@dlucredio**, durante o Ensino Não Presencial Empergencial - 2020, da Universidade Federal de São Carlos (UFSCar), por:
 * Luciana Oliveira de Souza Gomes **@lufscar**
 * Vinicius de Oliveira Peixoto **@viniciuspeixoto**
