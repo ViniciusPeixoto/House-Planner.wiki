@@ -14,7 +14,7 @@ A linguagem foi projetada durante a discilplina de Construção de Compiladores 
 * `addRoom(_identifier);` Adição do cômodo _identifier na planta da casa
 * `subRoom(_identifier);` Remoção do cômodo _identifier na planta da casa
 * `createAlert(observações);` Escrita da string "obsvações"
-* `buildHouse();` verificação de fim de código e retono do resultado
+* `buildHouse();` verificação de fim de código e retorno do resultado
 
 #### Tipos de Dado: 
 * **Módulo/ blockname**: usado para definir um módulo do programa, na forma do nome de um imóvel com todas as letra minúsculas Ex.: casa
