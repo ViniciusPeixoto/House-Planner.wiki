@@ -36,3 +36,6 @@ A linguagem foi projetada durante a discilplina de Construção de Compiladores 
 > * **`BathRoom`**: Banheiro 
 > * **`Kitchen`**: Cozinha
 * **Tipo do Usuário / _USERTYPE_**: usado para definir novos tipos de cômodo, na forma de uma cadeia de letras com a inicial maiúscula e pelo menos uma letra minúscula Ex.:Lavanderia
+
+#### Dicas:
+1. Para consultar o Custo Unitário Básico (CUB) atual [CLIQUE AQUI!](http://www.cub.org.br/)
