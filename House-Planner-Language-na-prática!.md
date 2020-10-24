@@ -1,6 +1,6 @@
 ## Como Usar?
 
-Você precisa:
+Para programar em HPL ou testar um programa na nossa linguagem, você deve:
 1.  Baixar ou clonar este repositório na sua máquina local
 2.  Ter instalada a IDE Apache NetBeans IDE 12.0 (ou equivalente) e o java como sua variável de ambiente JAVAHOME
 3.  Abrir o projeto na sua IDE e "construir" o projeto, na IDE sugerida basta clicar no botão "clean and build" simbolizado por ícone que contém um martelo e uma vassoura
