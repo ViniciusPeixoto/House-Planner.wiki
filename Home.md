@@ -10,8 +10,9 @@ A linguagem foi projetada durante a discilplina de Construção de Compiladores 
 * *Rafael Rodrigues Bordin* **@bordax**
 * *Vinicius de Oliveira Peixoto* **@viniciuspeixoto**
 
+[Para acessar o vídeo de apresentação da HPL clique aqui :)](https://youtu.be/2j2d1EjllL4)
 
-![Logo](https://github.com/ViniciusPeixoto/House-Planner/blob/main/Logo/HPL%20%20Logo.gif)
+![Logo](https://github.com/ViniciusPeixoto/House-Planner/blob/main/image/HPL%20%20Logo.gif)
 
 ***
 
